@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+*.user
+.vscode/
+SessionLogs/
+TestResults/
+
+*.csv.tmp
+*.html.tmp
+.DS_Store
+Thumbs.db

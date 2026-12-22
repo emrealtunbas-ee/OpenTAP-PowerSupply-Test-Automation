@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="AntsisSteps.PowerSupplyTest.PowerSupplyTest" Id="c92675f5-b153-4530-afa2-4438662af289">
+      <PSU type="OpenTap.ScpiInstrument" Source="OpenTap.InstrumentSettings">PSU</PSU>
+      <DMM type="OpenTap.ScpiInstrument" Source="OpenTap.InstrumentSettings">DMM</DMM>
+      <InputVoltage>12</InputVoltage>
+      <MinInputVoltage>11.4</MinInputVoltage>
+      <MaxInputVoltage>12.6</MaxInputVoltage>
+      <CurrentLimit>0.5</CurrentLimit>
+      <Min5V>4.75</Min5V>
+      <Max5V>5.25</Max5V>
+      <Min3V3>3.135</Min3V3>
+      <Max3V3>3.465</Max3V3>
+      <Custom5V>5</Custom5V>
+      <Custom3V3>3.3</Custom3V3>
+      <SampleCount>10</SampleCount>
+      <SettlingTime>0.5</SettlingTime>
+      <RetryCount>1</RetryCount>
+      <SerialNumber>SIM-DUT-001</SerialNumber>
+      <ReportDirectory></ReportDirectory>
+      <Name Metadata="Step Name">Power Supply Test</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.35.3+0200ae73" />
+  </Package.Dependencies>
+</TestPlan>

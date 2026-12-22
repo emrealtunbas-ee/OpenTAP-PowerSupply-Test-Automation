@@ -1,0 +1,37 @@
+OpenTAP Command Line Interface 9.35.3+0200ae73
+
+Loaded test plan from <PROJECT_ROOT>\test_plans\PowerSupplyTest.TapPlan [141 ms]
+Test Plan: PowerSupplyTest
+-----------------------------------------------------------------
+Starting TestPlan 'PowerSupplyTest' on 12/21/2026 17:03:06, 1 of 1 TestSteps enabled.
+Now connected to: ANTSim,PSU-01,001,1.0
+Now connected to: ANTSim,DMM-TIMEOUT,005,1.0
+Resource "PSU (TCPIP0::localhost::20002::SOCKET)" opened. [122 ms]
+Resource "DMM (TCPIP0::localhost::20003::SOCKET)" opened. [122 ms]
+Resource "Usage Statistics" opened. [649 ms]
+"Power Supply Test" started.
+Validate settings: DUT SIM-DUT-001; 10 samples; 1 retries  | PASS
+Identify PSU: ANTSim,PSU-01,001,1.0  | PASS
+Scenario: timeout
+Identify DMM: ANTSim,DMM-TIMEOUT,005,1.0  | PASS
+Set input voltage: 12.0 V | PASS
+Set current limit: 0.5 A | PASS
+Enable PSU output: 1 state | PASS | Limits: 1 - 1
+Settling time: 0.5 s | PASS
+Updates available for:
+ - OpenTAP AI Tools: 0.4.0+fe34e427 -> 0.5.0+2be372ca
+ - AI: 0.4.0+fe34e427 -> 0.5.0+2be372ca
+Retry 1: MEAS:VOLT:DC? (@1) | VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.
+Disable PSU output: 0 state | PASS | Limits: 0 - 0
+Power supply safely switched off
+Measure 3.3 V:  V | NOT_RUN | Limits: 3.135 - 3.465
+CSV report: <PROJECT_ROOT>\results\timeout.csv
+Graphical report: <PROJECT_ROOT>\results\timeout.html
+"Power Supply Test" completed with verdict 'Error'. [4.55 s]
+------- Summary of test plan started 12/21/2026 17:03:06 -------
+ Power Supply Test                                4.55 s    Error  
+----------------------------------------------------------------
+----- Test plan completed with verdict Error in  5.64 s    -----
+Resource "Usage Statistics" closed. [98.8 us]
+Resource "PSU (TCPIP0::localhost::20002::SOCKET)" closed. [1.42 ms]
+Resource "DMM (TCPIP0::localhost::20003::SOCKET)" closed. [1.65 ms]

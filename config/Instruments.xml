@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='utf-8'?>
+<InstrumentSettings type="OpenTap.InstrumentSettings">
+  <ScpiInstrument type="OpenTap.ScpiInstrument" Source="">
+    <VisaAddress>TCPIP0::localhost::20002::SOCKET</VisaAddress>
+    <IoTimeout>2000</IoTimeout>
+    <FinegrainedLock>false</FinegrainedLock>
+    <Lock>false</Lock>
+    <LockRetries>5</LockRetries>
+    <LockHoldoff>0.1</LockHoldoff>
+    <QueryErrorAfterCommand>false</QueryErrorAfterCommand>
+    <SendClearOnConnect>true</SendClearOnConnect>
+    <VerboseLoggingEnabled>true</VerboseLoggingEnabled>
+    <Name>PSU</Name>
+  </ScpiInstrument>
+  <ScpiInstrument type="OpenTap.ScpiInstrument" Source="">
+    <VisaAddress>TCPIP0::localhost::20003::SOCKET</VisaAddress>
+    <IoTimeout>2000</IoTimeout>
+    <FinegrainedLock>false</FinegrainedLock>
+    <Lock>false</Lock>
+    <LockRetries>5</LockRetries>
+    <LockHoldoff>0.1</LockHoldoff>
+    <QueryErrorAfterCommand>false</QueryErrorAfterCommand>
+    <SendClearOnConnect>true</SendClearOnConnect>
+    <VerboseLoggingEnabled>true</VerboseLoggingEnabled>
+    <Name>DMM</Name>
+  </ScpiInstrument>
+  <ScpiInstrument type="OpenTap.ScpiInstrument" Source="">
+    <VisaAddress>TCPIP0::localhost::20004::SOCKET</VisaAddress>
+    <IoTimeout>2000</IoTimeout>
+    <FinegrainedLock>false</FinegrainedLock>
+    <Lock>false</Lock>
+    <LockRetries>5</LockRetries>
+    <LockHoldoff>0.1</LockHoldoff>
+    <QueryErrorAfterCommand>false</QueryErrorAfterCommand>
+    <SendClearOnConnect>true</SendClearOnConnect>
+    <VerboseLoggingEnabled>true</VerboseLoggingEnabled>
+    <Name>DMM - Fail 5V</Name>
+  </ScpiInstrument>
+  <ScpiInstrument type="OpenTap.ScpiInstrument" Source="">
+    <VisaAddress>TCPIP0::localhost::20005::SOCKET</VisaAddress>
+    <IoTimeout>2000</IoTimeout>
+    <FinegrainedLock>false</FinegrainedLock>
+    <Lock>false</Lock>
+    <LockRetries>5</LockRetries>
+    <LockHoldoff>0.1</LockHoldoff>
+    <QueryErrorAfterCommand>false</QueryErrorAfterCommand>
+    <SendClearOnConnect>true</SendClearOnConnect>
+    <VerboseLoggingEnabled>true</VerboseLoggingEnabled>
+    <Name>DMM - Fail 3V3</Name>
+  </ScpiInstrument>
+  <ScpiInstrument type="OpenTap.ScpiInstrument" Source="">
+    <VisaAddress>TCPIP0::localhost::20006::SOCKET</VisaAddress>
+    <IoTimeout>2000</IoTimeout>
+    <FinegrainedLock>false</FinegrainedLock>
+    <Lock>false</Lock>
+    <LockRetries>5</LockRetries>
+    <LockHoldoff>0.1</LockHoldoff>
+    <QueryErrorAfterCommand>false</QueryErrorAfterCommand>
+    <SendClearOnConnect>true</SendClearOnConnect>
+    <VerboseLoggingEnabled>true</VerboseLoggingEnabled>
+    <Name>DMM - Timeout</Name>
+  </ScpiInstrument>
+  <ScpiInstrument type="OpenTap.ScpiInstrument" Source="">
+    <VisaAddress>TCPIP0::localhost::20007::SOCKET</VisaAddress>
+    <IoTimeout>2000</IoTimeout>
+    <FinegrainedLock>false</FinegrainedLock>
+    <Lock>false</Lock>
+    <LockRetries>5</LockRetries>
+    <LockHoldoff>0.1</LockHoldoff>
+    <QueryErrorAfterCommand>false</QueryErrorAfterCommand>
+    <SendClearOnConnect>true</SendClearOnConnect>
+    <VerboseLoggingEnabled>true</VerboseLoggingEnabled>
+    <Name>DMM - Custom Scenario</Name>
+  </ScpiInstrument>
+  <ScpiInstrument type="OpenTap.ScpiInstrument" Source="">
+    <VisaAddress>TCPIP0::localhost::20008::SOCKET</VisaAddress>
+    <IoTimeout>2000</IoTimeout>
+    <FinegrainedLock>false</FinegrainedLock>
+    <Lock>false</Lock>
+    <LockRetries>5</LockRetries>
+    <LockHoldoff>0.1</LockHoldoff>
+    <QueryErrorAfterCommand>false</QueryErrorAfterCommand>
+    <SendClearOnConnect>true</SendClearOnConnect>
+    <VerboseLoggingEnabled>true</VerboseLoggingEnabled>
+    <Name>DMM - Fail Both</Name>
+  </ScpiInstrument>
+  <ScpiInstrument type="OpenTap.ScpiInstrument" Source="">
+    <VisaAddress>TCPIP0::localhost::20009::SOCKET</VisaAddress>
+    <IoTimeout>2000</IoTimeout>
+    <FinegrainedLock>false</FinegrainedLock>
+    <Lock>false</Lock>
+    <LockRetries>5</LockRetries>
+    <LockHoldoff>0.1</LockHoldoff>
+    <QueryErrorAfterCommand>false</QueryErrorAfterCommand>
+    <SendClearOnConnect>true</SendClearOnConnect>
+    <VerboseLoggingEnabled>true</VerboseLoggingEnabled>
+    <Name>DMM - Unstable</Name>
+  </ScpiInstrument>
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.35.3" />
+  </Package.Dependencies>
+</InstrumentSettings>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+
+    <TestStep type="OpenTap.Plugins.BasicSteps.SCPIRegexStep"
+              Id="05a0ca0f-4898-4da6-ae8d-248611cb62ac">
+
+      <Instrument Source="OpenTap.InstrumentSettings">PSU</Instrument>
+      <Action>Query</Action>
+      <Query>*IDN?</Query>
+      <AddToLog>true</AddToLog>
+      <RegularExpressionPattern>
+        <Value>^ANTSim,PSU-01,</Value>
+        <IsEnabled>true</IsEnabled>
+      </RegularExpressionPattern>
+      <VerdictOnMatch>Pass</VerdictOnMatch>
+      <VerdictOnNoMatch>Fail</VerdictOnNoMatch>
+      <Name Metadata="Step Name">Identify Power Supply</Name>
+
+    </TestStep>
+
+    <TestStep type="OpenTap.Plugins.BasicSteps.SCPIRegexStep"
+              Id="21d0ea26-5e9c-4e71-b90b-d593fde3db59">
+
+      <Instrument Source="OpenTap.InstrumentSettings">DMM</Instrument>
+      <Action>Query</Action>
+      <Query>*IDN?</Query>
+      <AddToLog>true</AddToLog>
+      <RegularExpressionPattern>
+        <Value>^ANTSim,DMM-01,</Value>
+        <IsEnabled>true</IsEnabled>
+      </RegularExpressionPattern>
+      <VerdictOnMatch>Pass</VerdictOnMatch>
+      <VerdictOnNoMatch>Fail</VerdictOnNoMatch>
+      <Name Metadata="Step Name">Identify Multimeter</Name>
+
+    </TestStep>
+
+  </Steps>
+
+  <Package.Dependencies>
+    <Package Name="OpenTAP" Version="^9.35.3" />
+  </Package.Dependencies>
+
+</TestPlan>

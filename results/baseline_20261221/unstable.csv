@@ -1,0 +1,11 @@
+﻿timestamp,scenario,step,measured_value,unit,lower_limit,upper_limit,step_result,overall_result,error_message,run_id,serial_number,requested_samples,settling_time_s,retry_limit,retry_count,retry_details,nominal_value,sample_count,average,minimum,maximum,deviation_pct,out_of_limit_count,sample_values
+2026-12-21T17:03:21.774+03:00,unstable,Validate settings,DUT SIM-DUT-001; 10 samples; 1 retries,,,,PASS,FAIL,,20261221_170322_293341_82399c81,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:21.776+03:00,unstable,Identify PSU,"ANTSim,PSU-01,001,1.0",,,,PASS,FAIL,,20261221_170322_293341_82399c81,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:21.778+03:00,unstable,Identify DMM,"ANTSim,DMM-UNSTABLE,008,1.0",,,,PASS,FAIL,,20261221_170322_293341_82399c81,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:21.778+03:00,unstable,Set input voltage,12.0,V,,,PASS,FAIL,,20261221_170322_293341_82399c81,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:21.779+03:00,unstable,Set current limit,0.5,A,,,PASS,FAIL,,20261221_170322_293341_82399c81,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:21.780+03:00,unstable,Enable PSU output,1,state,1,1,PASS,FAIL,,20261221_170322_293341_82399c81,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:22.281+03:00,unstable,Settling time,0.5,s,,,PASS,FAIL,,20261221_170322_293341_82399c81,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:22.284+03:00,unstable,Measure 5 V,4.5069,V,4.75,5.25,FAIL,FAIL,,20261221_170322_293341_82399c81,SIM-DUT-001,10,0.5,1,0,,5.0,10,4.5069,4.452,4.603,-9.862,10,"[4.467,4.48,4.452,4.518,4.493,4.547,4.454,4.562,4.603,4.493]"
+2026-12-21T17:03:22.290+03:00,unstable,Measure 3.3 V,3.2691,V,3.135,3.465,PASS,FAIL,,20261221_170322_293341_82399c81,SIM-DUT-001,10,0.5,1,0,,3.3,10,3.2691,3.201,3.364,-0.936364,0,"[3.207,3.23,3.349,3.26,3.207,3.364,3.317,3.322,3.234,3.201]"
+2026-12-21T17:03:22.290+03:00,unstable,Disable PSU output,0,state,0,0,PASS,FAIL,,20261221_170322_293341_82399c81,SIM-DUT-001,10,0.5,1,0,,,,,,,,,

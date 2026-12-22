@@ -1,0 +1,11 @@
+﻿timestamp,scenario,step,measured_value,unit,lower_limit,upper_limit,step_result,overall_result,error_message,run_id,serial_number,requested_samples,settling_time_s,retry_limit,retry_count,retry_details,nominal_value,sample_count,average,minimum,maximum,deviation_pct,out_of_limit_count,sample_values
+2026-12-21T17:03:07.478+03:00,timeout,Validate settings,DUT SIM-DUT-001; 10 samples; 1 retries,,,,PASS,ERROR,,20261221_170312_015140_8d208235,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:07.481+03:00,timeout,Identify PSU,"ANTSim,PSU-01,001,1.0",,,,PASS,ERROR,,20261221_170312_015140_8d208235,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:07.482+03:00,timeout,Identify DMM,"ANTSim,DMM-TIMEOUT,005,1.0",,,,PASS,ERROR,,20261221_170312_015140_8d208235,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:07.483+03:00,timeout,Set input voltage,12.0,V,,,PASS,ERROR,,20261221_170312_015140_8d208235,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:07.484+03:00,timeout,Set current limit,0.5,A,,,PASS,ERROR,,20261221_170312_015140_8d208235,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:07.486+03:00,timeout,Enable PSU output,1,state,1,1,PASS,ERROR,,20261221_170312_015140_8d208235,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:07.987+03:00,timeout,Settling time,0.5,s,,,PASS,ERROR,,20261221_170312_015140_8d208235,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:12.011+03:00,timeout,Measure 5 V,,V,4.75,5.25,ERROR,ERROR,VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.,20261221_170312_015140_8d208235,SIM-DUT-001,10,0.5,1,1,Retry 1: MEAS:VOLT:DC? (@1) | VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.,5.0,0,,,,,0,[]
+2026-12-21T17:03:12.011+03:00,timeout,Disable PSU output,0,state,0,0,PASS,ERROR,,20261221_170312_015140_8d208235,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-21T17:03:12.011+03:00,timeout,Measure 3.3 V,,V,3.135,3.465,NOT_RUN,ERROR,Earlier step did not complete,20261221_170312_015140_8d208235,SIM-DUT-001,10,0.5,1,0,,3.3,0,,,,,0,[]

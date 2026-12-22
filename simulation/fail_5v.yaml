@@ -1,0 +1,72 @@
+spec: "1.0"
+
+devices:
+  power_supply:
+    eom:
+      TCPIP SOCKET:
+        q: "\n"
+        r: "\n"
+
+    dialogues:
+      - q: "*IDN?"
+        r: "ANTSim,PSU-01,001,1.0"
+      - q: "*CLS"
+
+    properties:
+      voltage:
+        default: 0.0
+        getter:
+          q: "VOLT?"
+          r: "{:.3f}"
+        setter:
+          q: "VOLT {:f}"
+        specs:
+          min: 0
+          max: 30
+          type: float
+
+      current:
+        default: 0.0
+        getter:
+          q: "CURR?"
+          r: "{:.3f}"
+        setter:
+          q: "CURR {:f}"
+        specs:
+          min: 0
+          max: 5
+          type: float
+
+      output_enabled:
+        default: 0
+        getter:
+          q: "OUTP?"
+          r: "{:d}"
+        setter:
+          q: "OUTP {:d}"
+        specs:
+          valid: [0, 1]
+          type: int
+
+  multimeter:
+    eom:
+      TCPIP SOCKET:
+        q: "\n"
+        r: "\n"
+
+    dialogues:
+      - q: "*IDN?"
+        r: "ANTSim,DMM-FAIL5V,003,1.0"
+      - q: "*CLS"
+      - q: "MEAS:VOLT:DC? (@1)"
+        r: "4.600"
+      - q: "MEAS:VOLT:DC? (@2)"
+        r: "3.310"
+
+resources:
+  TCPIP::localhost::20002::SOCKET:
+    device: power_supply
+
+  TCPIP::localhost::20003::SOCKET:
+    device: multimeter
+

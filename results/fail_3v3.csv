@@ -1,0 +1,13 @@
+﻿timestamp,scenario,step,measured_value,unit,lower_limit,upper_limit,step_result,overall_result,error_message,run_id,serial_number,requested_samples,settling_time_s,retry_limit,retry_count,retry_details,nominal_value,sample_count,average,minimum,maximum,deviation_pct,out_of_limit_count,sample_values
+2026-12-22T10:22:26.230+03:00,fail_3v3,Validate settings,DUT SIM-DUT-001; 10 samples; 1 retries,,,,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:26.230+03:00,fail_3v3,Validate DUT input voltage,12.0,V,11.4,12.6,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:26.230+03:00,fail_3v3,Identify PSU,"ANTSim,PSU-01,001,1.0",,,,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:26.230+03:00,fail_3v3,Identify DMM,"ANTSim,DMM-FAIL3V3,004,1.0",,,,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:26.230+03:00,fail_3v3,Verify PSU off before configuration,0,state,0,0,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:26.230+03:00,fail_3v3,Set input voltage,12.0,V,11.4,12.6,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:26.230+03:00,fail_3v3,Set current limit,0.5,A,,,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:26.240+03:00,fail_3v3,Enable PSU output,1,state,1,1,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:26.741+03:00,fail_3v3,Settling time,0.5,s,,,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:26.743+03:00,fail_3v3,Measure 5 V,5.02,V,4.75,5.25,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,5.0,10,5.02,5.02,5.02,0.4,0,"[5.02,5.02,5.02,5.02,5.02,5.02,5.02,5.02,5.02,5.02]"
+2026-12-22T10:22:26.750+03:00,fail_3v3,Measure 3.3 V,3.55,V,3.135,3.465,FAIL,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,3.3,10,3.55,3.55,3.55,7.575758,10,"[3.55,3.55,3.55,3.55,3.55,3.55,3.55,3.55,3.55,3.55]"
+2026-12-22T10:22:26.750+03:00,fail_3v3,Disable PSU output,0,state,0,0,PASS,FAIL,,20261222_102226_750280_195643b9,SIM-DUT-001,10,0.5,1,0,,,,,,,,,

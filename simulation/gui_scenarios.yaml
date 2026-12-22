@@ -1,0 +1,191 @@
+spec: "1.0"
+
+devices:
+  power_supply:
+    eom:
+      TCPIP SOCKET:
+        q: "\n"
+        r: "\n"
+
+    dialogues:
+      - q: "*IDN?"
+        r: "ANTSim,PSU-01,001,1.0"
+      - q: "*CLS"
+
+    properties:
+      voltage:
+        default: 0.0
+        getter:
+          q: "VOLT?"
+          r: "{:.3f}"
+        setter:
+          q: "VOLT {:f}"
+        specs:
+          min: 0
+          max: 30
+          type: float
+
+      current:
+        default: 0.0
+        getter:
+          q: "CURR?"
+          r: "{:.3f}"
+        setter:
+          q: "CURR {:f}"
+        specs:
+          min: 0
+          max: 5
+          type: float
+
+      output_enabled:
+        default: 0
+        getter:
+          q: "OUTP?"
+          r: "{:d}"
+        setter:
+          q: "OUTP {:d}"
+        specs:
+          valid: [0, 1]
+          type: int
+
+  multimeter:
+    eom:
+      TCPIP SOCKET:
+        q: "\n"
+        r: "\n"
+
+    dialogues:
+      - q: "*IDN?"
+        r: "ANTSim,DMM-01,002,1.0"
+      - q: "*CLS"
+      - q: "MEAS:VOLT:DC? (@1)"
+        r: "5.020"
+      - q: "MEAS:VOLT:DC? (@2)"
+        r: "3.310"
+
+  multimeter_fail_5v:
+    eom:
+      TCPIP SOCKET:
+        q: "\n"
+        r: "\n"
+    dialogues:
+      - q: "*IDN?"
+        r: "ANTSim,DMM-FAIL5V,003,1.0"
+      - q: "*CLS"
+      - q: "MEAS:VOLT:DC? (@1)"
+        r: "4.600"
+      - q: "MEAS:VOLT:DC? (@2)"
+        r: "3.310"
+
+  multimeter_fail_3v3:
+    eom:
+      TCPIP SOCKET:
+        q: "\n"
+        r: "\n"
+    dialogues:
+      - q: "*IDN?"
+        r: "ANTSim,DMM-FAIL3V3,004,1.0"
+      - q: "*CLS"
+      - q: "MEAS:VOLT:DC? (@1)"
+        r: "5.020"
+      - q: "MEAS:VOLT:DC? (@2)"
+        r: "3.550"
+
+  multimeter_timeout:
+    eom:
+      TCPIP SOCKET:
+        q: "\n"
+        r: "\n"
+    dialogues:
+      - q: "*IDN?"
+        r: "ANTSim,DMM-TIMEOUT,005,1.0"
+      - q: "*CLS"
+      - q: "MEAS:VOLT:DC? (@1)"
+      - q: "MEAS:VOLT:DC? (@2)"
+        r: "3.310"
+
+  multimeter_custom:
+    eom:
+      TCPIP SOCKET:
+        q: "\n"
+        r: "\n"
+    dialogues:
+      - q: "*IDN?"
+        r: "ANTSim,DMM-CUSTOM,006,1.0"
+      - q: "*CLS"
+    properties:
+      rail_5v:
+        default: 5.0
+        getter:
+          q: "MEAS:VOLT:DC? (@1)"
+          r: "{:.3f}"
+        setter:
+          q: "SIM:VOLT:CH1 {:f}"
+        specs:
+          min: -30
+          max: 30
+          type: float
+      rail_3v3:
+        default: 3.3
+        getter:
+          q: "MEAS:VOLT:DC? (@2)"
+          r: "{:.3f}"
+        setter:
+          q: "SIM:VOLT:CH2 {:f}"
+        specs:
+          min: -30
+          max: 30
+          type: float
+
+  multimeter_fail_both:
+    eom:
+      TCPIP SOCKET:
+        q: "\n"
+        r: "\n"
+    dialogues:
+      - q: "*IDN?"
+        r: "ANTSim,DMM-FAILBOTH,007,1.0"
+      - q: "*CLS"
+      - q: "MEAS:VOLT:DC? (@1)"
+        r: "4.600"
+      - q: "MEAS:VOLT:DC? (@2)"
+        r: "3.550"
+
+  multimeter_unstable:
+    eom:
+      TCPIP SOCKET:
+        q: "\n"
+        r: "\n"
+    dialogues:
+      - q: "*IDN?"
+        r: "ANTSim,DMM-UNSTABLE,008,1.0"
+      - q: "*CLS"
+      - q: "MEAS:VOLT:DC? (@1)"
+        r: "{RANDOM(4.40, 4.70, 1):.3f}"
+      - q: "MEAS:VOLT:DC? (@2)"
+        r: "{RANDOM(3.20, 3.40, 1):.3f}"
+
+resources:
+  TCPIP::localhost::20002::SOCKET:
+    device: power_supply
+
+  TCPIP::localhost::20003::SOCKET:
+    device: multimeter
+
+  TCPIP::localhost::20004::SOCKET:
+    device: multimeter_fail_5v
+
+  TCPIP::localhost::20005::SOCKET:
+    device: multimeter_fail_3v3
+
+  TCPIP::localhost::20006::SOCKET:
+    device: multimeter_timeout
+
+  TCPIP::localhost::20007::SOCKET:
+    device: multimeter_custom
+
+  TCPIP::localhost::20008::SOCKET:
+    device: multimeter_fail_both
+
+  TCPIP::localhost::20009::SOCKET:
+    device: multimeter_unstable

@@ -1,0 +1,13 @@
+﻿timestamp,scenario,step,measured_value,unit,lower_limit,upper_limit,step_result,overall_result,error_message,run_id,serial_number,requested_samples,settling_time_s,retry_limit,retry_count,retry_details,nominal_value,sample_count,average,minimum,maximum,deviation_pct,out_of_limit_count,sample_values
+2026-12-22T10:22:30.349+03:00,timeout,Validate settings,DUT SIM-DUT-001; 10 samples; 1 retries,,,,PASS,ERROR,,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:30.349+03:00,timeout,Validate DUT input voltage,12.0,V,11.4,12.6,PASS,ERROR,,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:30.365+03:00,timeout,Identify PSU,"ANTSim,PSU-01,001,1.0",,,,PASS,ERROR,,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:30.365+03:00,timeout,Identify DMM,"ANTSim,DMM-TIMEOUT,005,1.0",,,,PASS,ERROR,,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:30.365+03:00,timeout,Verify PSU off before configuration,0,state,0,0,PASS,ERROR,,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:30.365+03:00,timeout,Set input voltage,12.0,V,11.4,12.6,PASS,ERROR,,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:30.365+03:00,timeout,Set current limit,0.5,A,,,PASS,ERROR,,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:30.365+03:00,timeout,Enable PSU output,1,state,1,1,PASS,ERROR,,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:30.870+03:00,timeout,Settling time,0.5,s,,,PASS,ERROR,,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:34.916+03:00,timeout,Measure 5 V,,V,4.75,5.25,ERROR,ERROR,VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,1,Retry 1: MEAS:VOLT:DC? (@1) | VI_ERROR_TMO (-1073807339): Timeout expired before operation completed.,5.0,0,,,,,0,[]
+2026-12-22T10:22:34.916+03:00,timeout,Disable PSU output,0,state,0,0,PASS,ERROR,,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,,,,,,,,
+2026-12-22T10:22:34.916+03:00,timeout,Measure 3.3 V,,V,3.135,3.465,NOT_RUN,ERROR,Earlier step did not complete,20261222_102234_916948_ee097087,SIM-DUT-001,10,0.5,1,0,,3.3,0,,,,,0,[]
